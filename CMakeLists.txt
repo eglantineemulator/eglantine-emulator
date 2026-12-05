@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(eglantine_nx2_probe LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+add_executable(nx2_probe src/jit_probe.cpp)
+target_include_directories(nx2_probe PRIVATE src)
