@@ -3,7 +3,7 @@
 Experimental **nx2** Switch compatibility runtime helper pairing **Dynarmic** ARM64-to-x86_64 JIT diagnostics, **Qt6** input profiles, and **Vulkan** render-pass capture instrumentation.
 
 <p align="center">
-<img width="1254" height="1254" alt="images1" src="https://github.com/user-attachments/assets/e52330ee-b3fb-4032-aacc-7dae5ea7be9a" />
+<img width="254" height="254" alt="images1" src="https://github.com/user-attachments/assets/e52330ee-b3fb-4032-aacc-7dae5ea7be9a" />
 <img width="693" height="443" alt="images2" src="https://github.com/user-attachments/assets/48e01208-c476-4c13-b7f7-eb825d1612ca" />
 
 
